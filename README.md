@@ -2,7 +2,7 @@
 
 Personal portfolio of Serla Snehal Chaithanya, a final-year B.Tech student at IIT Bhubaneswar, showcasing projects and internship experience in software development and machine learning.
 
-> **Live Site:** `https://snehalchaithanya-07.github.io/<repository-name>/` *(update after enabling GitHub Pages)*
+> **Live Site:** `https://snehalchaithanya-07.github.io/SnehalChaithanya-s-Portfolio/`
 
 ## Folder Structure
 
