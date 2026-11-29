@@ -1,0 +1,80 @@
+.profile-frame {
+  width: 210px;
+  height: 250px;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--surface);
+}
+
+.profile-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.about-copy {
+  font-size: 1.02rem;
+  color: var(--text-muted);
+}
+
+.meta-tile {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.75rem;
+  padding: 0.9rem 1rem;
+}
+
+.meta-label {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.meta-value {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.skills-panel {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 0.9rem;
+  padding: 1.5rem;
+}
+
+.skills-panel-ai {
+  border-top: 3px solid var(--accent-ai);
+}
+
+.skills-panel-web {
+  border-top: 3px solid var(--accent-web);
+}
+
+.skill-group-title {
+  font-size: 0.82rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin-bottom: 0.65rem;
+}
+
+.domain-pill {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.72rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 999px;
+}
+
+.domain-pill-ai {
+  background: rgba(56, 189, 248, 0.12);
+  color: var(--accent-ai);
+}
+
+.domain-pill-web {
+  background: rgba(52, 211, 153, 0.12);
+  color: var(--accent-web);
+}

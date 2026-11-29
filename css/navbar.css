@@ -1,0 +1,44 @@
+.portfolio-nav {
+  background-color: var(--nav-bg);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-brand {
+  color: var(--text);
+  font-size: 1.25rem;
+}
+
+.brand-mark {
+  color: var(--accent-ai);
+  font-family: "JetBrains Mono", monospace;
+}
+
+.portfolio-nav .nav-link {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 0.5rem 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.portfolio-nav .nav-link:hover,
+.portfolio-nav .nav-link.active {
+  color: var(--text);
+}
+
+.navbar-toggler {
+  color: var(--text);
+}
+
+.theme-toggle-btn {
+  border: 1px solid var(--border);
+  color: var(--text);
+  background: var(--surface);
+  width: 36px;
+  height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.5rem;
+}
